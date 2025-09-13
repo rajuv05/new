@@ -58,3 +58,27 @@ backend/faces/training/
 # Ignore model files (auto-generated)
 backend/faces/trainer.yml
 backend/faces/labels.txt
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+frontend-fixed/node_modules/
+frontend-fixed/.next/
+frontend-fixed/build/
+frontend-fixed/.vercel/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
